@@ -1,0 +1,31 @@
+{
+  "layers": {
+    "GEFS_Aerosol_Optical_Thickness_550nm": {
+      "id": "GEFS_Aerosol_Optical_Thickness_550nm",
+      "title": "Aerosol Optical Thickness (550 nm)",
+      "subtitle": "NOAA GEFS",
+      "description": "Global Ensemble Forecast System (GEFS) aerosol forecast of Optical Thickness at 550 nm.",
+      "group": "overlays",
+      "layergroup": "Aerosol Optical Depth",
+      "type": "wmts",
+      "projections": {
+        "geographic": {
+          "source": "NOAA_GEFS:geographic",
+          "matrixSet": "2km",
+          "format": "image/png",
+          "layer": "GEFS_Aerosol_Optical_Thickness_550nm"
+        }
+      },
+      "period": "daily",
+      "dateRanges": [
+        {
+          "startDate": "2026-02-18",
+          "dateInterval": "1"
+        }
+      ],
+      "palette": {
+        "id": "AERONET_AOD_500NM"
+      }
+    }
+  }
+}

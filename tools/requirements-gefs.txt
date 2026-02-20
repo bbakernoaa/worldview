@@ -1,0 +1,4 @@
+grib2io
+rasterio
+numpy
+requests

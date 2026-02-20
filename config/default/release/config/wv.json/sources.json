@@ -7,7 +7,26 @@
       "url": "https://gibs-{a-c}.earthdata.nasa.gov/wmts/epsg3031/best/wmts.cgi"
     },
     "GIBS:geographic": {
-      "url": "https://gibs-{a-c}.earthdata.nasa.gov/wmts/epsg4326/best/wmts.cgi"
+      "url": "https://gibs-{a-c}.earthdata.nasa.gov/wmts/epsg4326/best/wmts.cgi",
+      "matrixSets": {
+        "2km": {
+          "id": "2km",
+          "resolutions": [
+            0.5625,
+            0.28125,
+            0.140625,
+            0.0703125,
+            0.03515625,
+            0.017578125,
+            0.0087890625,
+            0.00439453125
+          ],
+          "tileSize": [
+            512,
+            512
+          ]
+        }
+      }
     },
     "GIBS:wms": {
       "url": "https://gibs-{a-c}.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi"
@@ -50,7 +69,10 @@
             1.0728836059570312e-06,
             5.364418029785156e-07
           ],
-          "tileSize": [256, 256],
+          "tileSize": [
+            256,
+            256
+          ],
           "tileMatrices": [
             {
               "matrixWidth": 1,
@@ -147,11 +169,23 @@
           "id": "31.25m",
           "maxResolution": 0.5625,
           "resolutions": [
-            0.5625, 0.28125, 0.140625, 0.0703125, 0.03515625, 0.017578125,
-            0.0087890625, 0.00439453125, 0.002197265625, 0.0010986328125,
-            0.00054931640625, 0.000274658203125
+            0.5625,
+            0.28125,
+            0.140625,
+            0.0703125,
+            0.03515625,
+            0.017578125,
+            0.0087890625,
+            0.00439453125,
+            0.002197265625,
+            0.0010986328125,
+            0.00054931640625,
+            0.000274658203125
           ],
-          "tileSize": [512, 512],
+          "tileSize": [
+            512,
+            512
+          ],
           "tileMatrices": [
             {
               "matrixWidth": 2,
@@ -216,6 +250,28 @@
     },
     "EUMETSAT:wms": {
       "url": "https://view.eumetsat.int/geoserver/wms"
+    },
+    "NOAA_GEFS:geographic": {
+      "url": "https://noaa-gefs-pds.s3.amazonaws.com",
+      "matrixSets": {
+        "2km": {
+          "id": "2km",
+          "resolutions": [
+            0.5625,
+            0.28125,
+            0.140625,
+            0.0703125,
+            0.03515625,
+            0.017578125,
+            0.0087890625,
+            0.00439453125
+          ],
+          "tileSize": [
+            512,
+            512
+          ]
+        }
+      }
     }
   }
 }
