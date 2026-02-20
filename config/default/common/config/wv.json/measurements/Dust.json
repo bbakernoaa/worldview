@@ -3,7 +3,7 @@
         "Dust": {
             "id": "dust",
             "title":    "Dust",
-            "subtitle": "Aqua/AIRS, Geostationary Ring, GOES-East/ABI, GOES-West/ABI, MERRA-2",
+            "subtitle": "Aqua/AIRS, Geostationary Ring, GOES-East/ABI, GOES-West/ABI, MERRA-2, NOAA GEFS",
             "sources": {
                 "Aqua/AIRS": {
                     "id": "aqua-airs",
@@ -53,6 +53,15 @@
                         "MERRA2_Dust_Surface_Mass_Concentration_PM25_Monthly",
                         "MERRA2_Dust_Surface_Mass_Concentration_Monthly",
                         "MERRA2_Total_Dust_Deposition_Dry_Wet_Monthly"
+                    ]
+                },
+                "NOAA GEFS": {
+                    "id": "noaa-gefs",
+                    "title": "NOAA GEFS",
+                    "description": "",
+                    "image": "",
+                    "settings": [
+                        "GEFS_Dust_Aerosol_Optical_Thickness_550nm"
                     ]
                 }
             }
